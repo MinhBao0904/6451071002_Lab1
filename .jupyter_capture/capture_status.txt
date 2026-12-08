@@ -1,0 +1,1445 @@
+P1Q1	OK	aN     NaN       NaN
+age        1046.0    NaN                   NaN  NaN   29.881135    14.4135  0.1667    21.0     28.0    39.0      80.0
+sibsp      1309.0    NaN                   NaN  NaN    0.498854   1.041658     0.0     0.0      0.0     1.0       8.0
+parch      1309.0    NaN                   NaN  NaN    0.385027    0.86556     0.0     0.0      0.0     0.0       9.0
+ticket       1309    929              CA. 2343   11         NaN        NaN     NaN     NaN      NaN     NaN       NaN
+fare       1308.0    NaN                   NaN  NaN   33.295479  51.758668     0.0  7.8958  14.4542  31.275  512.3292
+cabin         295    186           C23 C25 C27    6         NaN        NaN     NaN     NaN      NaN     NaN       NaN
+embarked     1307      3                     S  914         NaN        NaN     NaN     NaN      NaN     NaN       NaN
+boat          486     27                    13   39         NaN        NaN     NaN     NaN      NaN     NaN       NaN
+body        121.0    NaN                   NaN  NaN  160.809917  97.696922     1.0    72.0    155.0   256.0     328.0
+home.dest     745    369          New York, NY   64         NaN        NaN     NaN     NaN      NaN     NaN       NaN
+P1Q2	OK	P1Q2
+Last Checkpoint: 22 minutes ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'titanic.csv')
+print(d.isna().sum().sort_values(ascending=False).head(5).to_string())
+Đặng Minh Bảo - 6451071002
+body         1188
+cabin        1014
+boat          823
+home.dest     564
+age           263
+P1Q3	OK	_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'titanic.csv')
+d['age_band']=pd.cut(d.age,[0,10,18,22,27,33,40,66,np.inf],labels=False,include_lowest=True)
+print(d.groupby(['age_band','sex'],observed=True).survived.mean().unstack().to_string())
+fig,ax=plt.subplots(figsize=(8,4))
+for sex,g in d.groupby('sex'): ax.plot(g.groupby('age_band',observed=True).survived.mean(),marker='o',label=sex)
+ax.set(xlabel='Age group (8 bins)',ylabel='Survival rate',title='Survival by age and sex'); ax.legend(); savefig('titanic_age_sex_survival.png')
+bins=pd.cut(d.age,[0,20,40,60],right=True); d['age_smoothed']=d.age.groupby(bins,observed=False).transform('mean')
+print(d[['age','age_smoothed']].dropna().head().to_string(index=False))
+Đặng Minh Bảo - 6451071002
+sex         female      male
+age_band                    
+0.0       0.609756  0.555556
+1.0       0.745098  0.125000
+2.0       0.714286  0.164835
+3.0       0.750000  0.217391
+4.0       0.741935  0.196581
+5.0       0.803922  0.176471
+6.0       0.831169  0.170213
+7.0       1.000000  0.125000
+    age  age_smoothed
+29.0000      28.92732
+ 0.9167      12.78293
+ 2.0000      12.78293
+30.0000      28.92732
+25.0000      28.92732
+P1Q4	OK	iron['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'titanic.csv')
+summary=d.groupby(['embarked','pclass','sex'],observed=True).survived.mean().unstack('sex')
+print(summary.to_string())
+fig,ax=plt.subplots(figsize=(8,4)); summary.plot(kind='bar',ax=ax); ax.set(ylabel='Survival rate',title='Survival by port, class and sex'); savefig('titanic_embarked_class.png')
+Đặng Minh Bảo - 6451071002
+sex                female      male
+embarked pclass                    
+C        1       0.971831  0.400000
+         2       1.000000  0.294118
+         3       0.709677  0.214286
+Q        1       1.000000  0.000000
+         2       1.000000  0.000000
+         3       0.589286  0.122807
+S        1       0.956522  0.305556
+         2       0.870968  0.134228
+         3       0.395349  0.144809
+P1Q5	OK	r(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'titanic.csv'); d['family_size']=d.sibsp+d.parch
+print('Alone:',int((d.family_size==0).sum()),'With family:',int((d.family_size>0).sum()))
+print(d.groupby('family_size').survived.agg(['count','mean']).to_string())
+fig,ax=plt.subplots(figsize=(7,4)); d.groupby('family_size').survived.mean().plot(kind='bar',ax=ax); ax.set(xlabel='Family members aboard',ylabel='Survival rate',title='Survival by family size'); savefig('titanic_family.png')
+Đặng Minh Bảo - 6451071002
+Alone: 790 With family: 519
+             count      mean
+family_size                 
+0              790  0.302532
+1              235  0.536170
+2              159  0.566038
+3               43  0.697674
+4               22  0.272727
+5               25  0.200000
+6               16  0.250000
+7                8  0.000000
+10              11  0.000000
+P1Q6	OK	.0      0.0250         0.125      0.222222     0.294922                 0.3              1.0                0.0                0.0                1.0         0.000000          0.000000                0.8          0.009009                0.073730
+      1         0   male   30      1      2   151        S            3          C     Mr         0           0           0           1         4          4           4         30            37.75            0.0              0.0      0.3750         0.125      0.222222     0.294922                 0.3              0.0                0.0                0.0                1.0         0.571429          0.571429                0.8          0.135135                0.073730
+      1         0 female   25      1      2   151        S            3          C    Mrs         1           0           0           1         3          3           4         25            37.75            0.0              0.0      0.3125         0.125      0.222222     0.294922                 0.3              1.0                0.0                0.0                1.0         0.428571          0.428571                0.8          0.112613                0.073730
+Missing: 0
+P1Q7	OK	on_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'bank'/'bank-full.csv',sep=';')
+print('Shape:',d.shape); print(d.info())
+Đặng Minh Bảo - 6451071002
+Shape: (45211, 17)
+<class 'pandas.DataFrame'>
+RangeIndex: 45211 entries, 0 to 45210
+Data columns (total 17 columns):
+ #   Column     Non-Null Count  Dtype
+---  ------     --------------  -----
+ 0   age        45211 non-null  int64
+ 1   job        45211 non-null  str  
+ 2   marital    45211 non-null  str  
+ 3   education  45211 non-null  str  
+ 4   default    45211 non-null  str  
+ 5   balance    45211 non-null  int64
+ 6   housing    45211 non-null  str  
+ 7   loan       45211 non-null  str  
+ 8   contact    45211 non-null  str  
+ 9   day        45211 non-null  int64
+ 10  month      45211 non-null  str  
+ 11  duration   45211 non-null  int64
+ 12  campaign   45211 non-null  int64
+ 13  pdays      45211 non-null  int64
+ 14  previous   45211 non-null  int64
+ 15  poutcome   45211 non-null  str  
+ 16  y          45211 non-null  str  
+dtypes: int64(7), str(10)
+memory usage: 5.9 MB
+None
+P1Q8	OK	    yes  25130          NaN          NaN     NaN    NaN    NaN     NaN       NaN
+loan         45211      2           no  37967          NaN          NaN     NaN    NaN    NaN     NaN       NaN
+contact      45211      3     cellular  29285          NaN          NaN     NaN    NaN    NaN     NaN       NaN
+day        45211.0    NaN          NaN    NaN    15.806419     8.322476     1.0    8.0   16.0    21.0      31.0
+month        45211     12          may  13766          NaN          NaN     NaN    NaN    NaN     NaN       NaN
+duration   45211.0    NaN          NaN    NaN    258.16308   257.527812     0.0  103.0  180.0   319.0    4918.0
+campaign   45211.0    NaN          NaN    NaN     2.763841     3.098021     1.0    1.0    2.0     3.0      63.0
+pdays      45211.0    NaN          NaN    NaN    40.197828   100.128746    -1.0   -1.0   -1.0    -1.0     871.0
+previous   45211.0    NaN          NaN    NaN     0.580323     2.303441     0.0    0.0    0.0     0.0     275.0
+poutcome     45211      4      unknown  36959          NaN          NaN     NaN    NaN    NaN     NaN       NaN
+y            45211      2           no  39922          NaN          NaN     NaN    NaN    NaN     NaN       NaN
+P1Q9	OK	P1Q9
+Last Checkpoint: 17 minutes ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'bank'/'bank-full.csv',sep=';')
+print(d.isna().sum().sort_values(ascending=False).head().to_string()); print(d.y.value_counts(normalize=True).to_string())
+Đặng Minh Bảo - 6451071002
+age          0
+job          0
+marital      0
+education    0
+default      0
+y
+no     0.883015
+yes    0.116985
+P1Q10	OK	-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'bank'/'bank-full.csv',sep=';')
+r=d.groupby('job').y.apply(lambda s:(s=='yes').mean()).sort_values(); print(r.to_string())
+fig,ax=plt.subplots(figsize=(8,4)); r.plot.barh(ax=ax); ax.set(xlabel='Subscription rate',title='Subscription by occupation'); savefig('bank_subscription_by_job.png')
+Đặng Minh Bảo - 6451071002
+job
+blue-collar      0.072750
+entrepreneur     0.082717
+housemaid        0.087903
+services         0.088830
+technician       0.110570
+unknown          0.118056
+self-employed    0.118429
+admin.           0.122027
+management       0.137556
+unemployed       0.155027
+retired          0.227915
+student          0.286780
+P1Q11	OK	P1Q11
+Last Checkpoint: 17 minutes ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'bank'/'bank-full.csv',sep=';')
+r=pd.crosstab(pd.cut(d.age,[0,25,35,45,55,100]),d.y,normalize='index'); print(r.to_string())
+fig,ax=plt.subplots(figsize=(8,4)); r.plot.bar(stacked=True,ax=ax); ax.set(ylabel='Share',title='Subscription by age group'); savefig('bank_subscription_by_age.png')
+Đặng Minh Bảo - 6451071002
+y                no       yes
+age                          
+(0, 25]    0.760479  0.239521
+(25, 35]   0.879969  0.120031
+(35, 45]   0.906106  0.093894
+(45, 55]   0.906473  0.093527
+(55, 100]  0.815102  0.184898
+P1Q12	OK	P1Q12
+Last Checkpoint: 17 minutes ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+d=pd.read_csv(DATA/'bank'/'bank-full.csv',sep=';'); d.to_csv(OUT/'bank_clean.csv',index=False)
+print('Saved:',OUT/'bank_clean.csv','rows:',len(d)); print('Duration is post-contact information and should not be used for pre-contact prediction.')
+Đặng Minh Bảo - 6451071002
+Saved: D:\Downloads\6451071002_Lab1\results\bank_clean.csv rows: 45211
+Duration is post-contact information and should not be used for pre-contact prediction.
+P1Q14	OK	s.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'tb_tracking.xlsx',header=None); f.columns=['id','device_id','co_level','humidity','temperature','time']
+f.time=pd.to_datetime(f.time,errors='coerce'); f=f[f.time>=pd.Timestamp('2018-01-03')].copy()
+print('Rows:',len(f)); print(f.head().to_string(index=False))
+Đặng Minh Bảo - 6451071002
+Rows: 1918
+     id  device_id  co_level  humidity  temperature                time
+31420.0        1.0       2.0       3.0          4.0 2018-01-03 13:11:07
+31421.0        1.0       2.0       3.0          4.0 2018-01-03 13:15:10
+31422.0    99005.0      58.0      26.0          0.0 2018-01-03 13:17:30
+31423.0    99005.0      58.0      26.0          0.0 2018-01-03 13:19:21
+31424.0    99005.0      58.0      26.0          0.0 2018-01-03 13:24:17
+P1Q15	OK	terLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'tb_tracking.xlsx',header=None); f.columns=['id','device_id','co_level','humidity','temperature','time']
+f.time=pd.to_datetime(f.time,errors='coerce'); f=f[f.time>=pd.Timestamp('2018-01-03')].copy(); f['minutes']=f.time.dt.hour*60+f.time.dt.minute
+print(f[['time','minutes']].head(10).to_string(index=False))
+Đặng Minh Bảo - 6451071002
+               time  minutes
+2018-01-03 13:11:07      791
+2018-01-03 13:15:10      795
+2018-01-03 13:17:30      797
+2018-01-03 13:19:21      799
+2018-01-03 13:24:17      804
+2018-01-03 13:29:13      809
+2018-01-03 13:34:10      814
+2018-01-03 14:05:34      845
+2018-01-03 14:10:43      850
+2018-01-03 14:15:39      855
+P1Q16	OK	).parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'tb_tracking.xlsx',header=None); f.columns=['id','device_id','co_level','humidity','temperature','time']
+f.time=pd.to_datetime(f.time,errors='coerce'); f=f[f.time>=pd.Timestamp('2018-01-03')].copy(); f['minutes']=f.time.dt.hour*60+f.time.dt.minute
+fig,ax=plt.subplots(figsize=(7,4)); ax.scatter(f.minutes,f['co_level'],s=10,alpha=.6); ax.set(xlabel='Minutes after midnight',ylabel='co_level',title='co_level by time of day'); savefig('q_co_level.png')
+print(f[['minutes','co_level']].describe().to_string())
+Đặng Minh Bảo - 6451071002
+           minutes     co_level
+count  1918.000000  1918.000000
+mean    709.421272    30.277112
+std     391.869731    91.463345
+min       1.000000     2.000000
+25%     396.000000    27.000000
+50%     713.000000    28.000000
+75%     992.250000    28.000000
+max    1439.000000  4030.000000
+P1Q17	OK	)
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'tb_tracking.xlsx',header=None); f.columns=['id','device_id','co_level','humidity','temperature','time']
+f.time=pd.to_datetime(f.time,errors='coerce'); f=f[f.time>=pd.Timestamp('2018-01-03')].copy(); f['minutes']=f.time.dt.hour*60+f.time.dt.minute
+fig,ax=plt.subplots(figsize=(7,4)); ax.scatter(f.minutes,f['humidity'],s=10,alpha=.6); ax.set(xlabel='Minutes after midnight',ylabel='humidity',title='humidity by time of day'); savefig('q_humidity.png')
+print(f[['minutes','humidity']].describe().to_string())
+Đặng Minh Bảo - 6451071002
+           minutes      humidity
+count  1918.000000   1918.000000
+mean    709.421272     74.707508
+std     391.869731    250.568960
+min       1.000000      3.000000
+25%     396.000000     61.000000
+50%     713.000000     70.500000
+75%     992.250000     79.000000
+max    1439.000000  11030.000000
+P1Q18	OK	pecs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'tb_tracking.xlsx',header=None); f.columns=['id','device_id','co_level','humidity','temperature','time']
+f.time=pd.to_datetime(f.time,errors='coerce'); f=f[f.time>=pd.Timestamp('2018-01-03')].copy(); f['minutes']=f.time.dt.hour*60+f.time.dt.minute
+fig,ax=plt.subplots(figsize=(7,4)); ax.scatter(f.minutes,f['temperature'],s=10,alpha=.6); ax.set(xlabel='Minutes after midnight',ylabel='temperature',title='temperature by time of day'); savefig('q_temperature.png')
+print(f[['minutes','temperature']].describe().to_string())
+Đặng Minh Bảo - 6451071002
+           minutes   temperature
+count  1918.000000  1.918000e+03
+mean    709.421272  2.360520e+06
+std     391.869731  4.996714e+05
+min       1.000000  0.000000e+00
+25%     396.000000  2.124662e+06
+50%     713.000000  2.331140e+06
+75%     992.250000  2.570745e+06
+max    1439.000000  5.340310e+06
+P2Q1	OK	t(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+print(f[['InvoiceNo','Description']].head(10).to_string(index=False)); print('Rows:',len(f))
+Đặng Minh Bảo - 6451071002
+InvoiceNo                         Description
+   536365  WHITE HANGING HEART T-LIGHT HOLDER
+   536365                 WHITE METAL LANTERN
+   536365      CREAM CUPID HEARTS COAT HANGER
+   536365 KNITTED UNION FLAG HOT WATER BOTTLE
+   536365      RED WOOLLY HOTTIE WHITE HEART.
+   536365        SET 7 BABUSHKA NESTING BOXES
+   536365   GLASS STAR FROSTED T-LIGHT HOLDER
+   536366              HAND WARMER UNION JACK
+   536366           HAND WARMER RED POLKA DOT
+   536367       ASSORTED COLOUR BIRD ORNAMENT
+Rows: 540455
+P2Q2	OK	o - 6451071002
+Country
+United Kingdom          486168
+Germany                   9042
+France                    8408
+EIRE                      7894
+Spain                     2485
+Netherlands               2363
+Belgium                   2031
+Switzerland               1967
+Portugal                  1501
+Australia                 1185
+Norway                    1072
+Italy                      758
+Channel Islands            748
+Finland                    685
+Cyprus                     614
+Sweden                     451
+Unspecified                446
+Austria                    398
+Denmark                    380
+Poland                     330
+Japan                      321
+Israel                     295
+Hong Kong                  284
+Singapore                  222
+Iceland                    182
+USA                        179
+Canada                     151
+Greece                     145
+Malta                      112
+United Arab Emirates        68
+European Community          60
+RSA                         58
+Lebanon                     45
+Lithuania                   35
+Brazil                      32
+Czech Republic              25
+Bahrain                     18
+Saudi Arabia                 9
+P2Q3	OK	                                                  
+536365                         0.0                      0.0                     0.0                         0.0                        0.0                        0.0                           0.0                               0.0
+536366                         0.0                      0.0                     0.0                         0.0                        0.0                        0.0                           0.0                               0.0
+536367                         0.0                      0.0                     0.0                         0.0                        0.0                        0.0                           0.0                               0.0
+536368                         0.0                      0.0                     0.0                         0.0                        0.0                        0.0                           0.0                               0.0
+536369                         0.0                      0.0                     0.0                         0.0                        0.0                        0.0                           0.0                               0.0
+P2Q4	OK	                                                  
+536365                       False                    False                   False                       False                      False                      False                         False                             False
+536366                       False                    False                   False                       False                      False                      False                         False                             False
+536367                       False                    False                   False                       False                      False                      False                         False                             False
+536368                       False                    False                   False                       False                      False                      False                         False                             False
+536369                       False                    False                   False                       False                      False                      False                         False                             False
+P2Q5	OK	ozenset({GREEN REGENCY TEACUP AND SAUCER})            0.051264            0.050032 0.037551    0.732497 14.640537               1.0  0.034986    3.551247       0.982040 0.589076   0.718409    0.741516
+   frozenset({JUMBO  BAG BAROQUE BLACK WHITE})         frozenset({JUMBO BAG RED RETROSPOT})            0.048747            0.103814 0.030534    0.626374  6.033613               1.0  0.025473    2.398615       0.877013 0.250219   0.583093    0.460246
+          frozenset({JUMBO BAG PINK POLKADOT})         frozenset({JUMBO BAG RED RETROSPOT})            0.062085            0.103814 0.042051    0.677308  6.524245               1.0  0.035605    2.777218       0.902774 0.339533   0.639927    0.541182
+frozenset({JUMBO SHOPPER VINTAGE RED PAISLEY})         frozenset({JUMBO BAG RED RETROSPOT})            0.060692            0.103814 0.035194    0.579876  5.585724               1.0  0.028893    2.133149       0.874018 0.272162   0.531209    0.459443
+           frozenset({JUMBO STORAGE BAG SUKI})         frozenset({JUMBO BAG RED RETROSPOT})            0.060531            0.103814 0.037390    0.617699  5.950055               1.0  0.031106    2.344190       0.885537 0.294515   0.573413    0.488932
+P2Q6	OK	
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+f=f[~f.InvoiceNo.str.contains('C',case=False,na=False)]; d=f[f.Country.eq('United Kingdom')].groupby(['InvoiceNo','Description'],as_index=False).Quantity.sum().pivot(index='InvoiceNo',columns='Description',values='Quantity').fillna(0).gt(0).drop(columns=['POSTAGE'],errors='ignore')
+a=apriori(d,min_support=.03,use_colnames=True,max_len=3,low_memory=True); g=fpgrowth(d,min_support=.03,use_colnames=True,max_len=3); print('Equal itemsets:',set(map(frozenset,a.itemsets))==set(map(frozenset,g.itemsets)))
+r=association_rules(a,metric='confidence',min_threshold=.50); fig,ax=plt.subplots(figsize=(7,5)); ax.scatter(r.support,r.confidence,c=r.lift,cmap='viridis'); savefig('q_uk_rules.png'); print('Apriori:',len(a),'FP-Growth:',len(g),'rules:',len(r))
+Đặng Minh Bảo - 6451071002
+Equal itemsets: True
+Apriori: 131 FP-Growth: 131 rules: 10
+P2Q7	OK	P2Q7
+Last Checkpoint: 23 minutes ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+f=f[~f.InvoiceNo.str.contains('C',case=False,na=False)]; print('Rows:',len(f)); print(f.Country.value_counts().reindex(['Germany','France']).to_string())
+Đặng Minh Bảo - 6451071002
+Rows: 531167
+Country
+Germany    9042
+France     8408
+P2Q8	OK	P2Q8
+Last Checkpoint: 1 minute ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+f=f[~f.InvoiceNo.str.contains('C',case=False,na=False)]
+for country,_,_ in COUNTRIES: print(country,int(f.Country.eq(country).sum()))
+Đặng Minh Bảo - 6451071002
+Germany 9042
+France 8408
+P2Q9	OK	                             0.0                              0.0                            0.0
+France (392, 1563)
+Description  10 COLOUR SPACEBOY PEN  12 COLOURED PARTY BALLOONS  12 EGG HOUSE PAINTED WOOD  12 MESSAGE CARDS WITH ENVELOPES  12 PENCIL SMALL TUBE WOODLAND
+InvoiceNo                                                                                                                                                 
+536370                          0.0                         0.0                        0.0                              0.0                            0.0
+536852                          0.0                         0.0                        0.0                              0.0                            0.0
+536974                          0.0                         0.0                        0.0                              0.0                            0.0
+537065                          0.0                         0.0                        0.0                              0.0                            0.0
+537463                          0.0                         0.0                        0.0                              0.0                            0.0
+P2Q10	OK	t: 1 minute ago
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+f=f[~f.InvoiceNo.str.contains('C',case=False,na=False)]
+for country,_,_ in COUNTRIES:
+d=f[f.Country.eq(country)].groupby(['InvoiceNo','Description'],as_index=False).Quantity.sum().pivot(index='InvoiceNo',columns='Description',values='Quantity').fillna(0).gt(0).drop(columns=['POSTAGE'],errors='ignore'); print(country,d.shape)
+Đặng Minh Bảo - 6451071002
+Germany (457, 1694)
+France (392, 1562)
+P2Q11	OK	M_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+f=f[~f.InvoiceNo.str.contains('C',case=False,na=False)]
+for country,sup,conf in COUNTRIES:
+d=f[f.Country.eq(country)].groupby(['InvoiceNo','Description'],as_index=False).Quantity.sum().pivot(index='InvoiceNo',columns='Description',values='Quantity').fillna(0).gt(0).drop(columns=['POSTAGE'],errors='ignore')
+a=apriori(d,min_support=sup,use_colnames=True,max_len=3,low_memory=True); r=association_rules(a,metric='confidence',min_threshold=conf); print(country,'itemsets',len(a),'rules',len(r))
+Đặng Minh Bảo - 6451071002
+Germany itemsets 59 rules 8
+France itemsets 51 rules 20
+P2Q12	OK	h=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+f=pd.read_excel(DATA/'Online Retail.xlsx'); f['Description']=f.Description.astype('string').str.strip(); f=f.dropna(subset=['InvoiceNo','Description']); f['InvoiceNo']=f.InvoiceNo.astype(str)
+f=f[~f.InvoiceNo.str.contains('C',case=False,na=False)]
+for country,sup,conf in COUNTRIES:
+d=f[f.Country.eq(country)].groupby(['InvoiceNo','Description'],as_index=False).Quantity.sum().pivot(index='InvoiceNo',columns='Description',values='Quantity').fillna(0).gt(0).drop(columns=['POSTAGE'],errors='ignore')
+a=apriori(d,min_support=sup,use_colnames=True,max_len=3,low_memory=True); g=fpgrowth(d,min_support=sup,use_colnames=True,max_len=3); print(country,'same:',set(map(frozenset,a.itemsets))==set(map(frozenset,g.itemsets)))
+ra=association_rules(a,metric='confidence',min_threshold=conf); fig,ax=plt.subplots(figsize=(6,4)); ax.scatter(ra.support,ra.confidence); savefig(f'q_{country}_rules.png')
+Đặng Minh Bảo - 6451071002
+Germany same: True
+France same: True
+P2Q13	OK	P2Q13
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+import csv
+with open(DATA/'groceries.csv',encoding='utf-8-sig',newline='') as fh: baskets=[[v.strip() for v in row if v.strip()] for row in csv.reader(fh)]
+from mlxtend.preprocessing import TransactionEncoder
+enc=TransactionEncoder(); arr=enc.fit(baskets).transform(baskets); d=pd.DataFrame(arr,columns=enc.columns_); print('Transactions/items:',d.shape)
+Đặng Minh Bảo - 6451071002
+Transactions/items: (9835, 169)
+P2Q14	OK	hlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+import csv
+with open(DATA/'groceries.csv',encoding='utf-8-sig',newline='') as fh: baskets=[[v.strip() for v in row if v.strip()] for row in csv.reader(fh)]
+from mlxtend.preprocessing import TransactionEncoder
+enc=TransactionEncoder(); d=pd.DataFrame(enc.fit(baskets).transform(baskets),columns=enc.columns_); rows=[]
+for s in [.0001,.00025,.0005,.00075,.001]:
+t=time.perf_counter(); z=apriori(d,min_support=s,use_colnames=True,max_len=3,low_memory=True); rows.append((s,len(z),time.perf_counter()-t))
+print(pd.DataFrame(rows,columns=['support','itemsets','seconds']).to_string(index=False))
+Đặng Minh Bảo - 6451071002
+ support  itemsets  seconds
+ 0.00010    149229 2.268493
+ 0.00025     44260 1.102223
+ 0.00050     24172 0.910691
+ 0.00075     13340 0.526632
+ 0.00100      9969 0.440925
+P2Q15	OK	']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+import csv
+with open(DATA/'groceries.csv',encoding='utf-8-sig',newline='') as fh: baskets=[[v.strip() for v in row if v.strip()] for row in csv.reader(fh)]
+from mlxtend.preprocessing import TransactionEncoder
+enc=TransactionEncoder(); d=pd.DataFrame(enc.fit(baskets).transform(baskets),columns=enc.columns_); rows=[]
+for s in [.0001,.00025,.0005,.00075,.001]:
+t=time.perf_counter(); z=fpgrowth(d,min_support=s,use_colnames=True,max_len=3); rows.append((s,len(z),time.perf_counter()-t))
+print(pd.DataFrame(rows,columns=['support','itemsets','seconds']).to_string(index=False))
+Đặng Minh Bảo - 6451071002
+ support  itemsets  seconds
+ 0.00010    149229 5.210801
+ 0.00025     44260 2.019834
+ 0.00050     24172 1.350301
+ 0.00075     13340 0.875698
+ 0.00100      9969 0.772560
+P2Q16	OK	
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+r=pd.read_csv(OUT/'groceries_benchmark.csv'); print(r.to_string(index=False))
+Đặng Minh Bảo - 6451071002
+algorithm  min_support  pattern_count  seconds
+  Apriori      0.00010         149229 0.967742
+FP-Growth      0.00010         149229 2.338298
+  Apriori      0.00025          44260 0.438030
+FP-Growth      0.00025          44260 0.885831
+  Apriori      0.00050          24172 0.296384
+FP-Growth      0.00050          24172 0.609467
+  Apriori      0.00075          13340 0.205420
+FP-Growth      0.00075          13340 0.399724
+  Apriori      0.00100           9969 0.237953
+FP-Growth      0.00100           9969 0.350954
+P2Q17	OK	P2Q17
+File
+Edit
+View
+Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+r=pd.read_csv(OUT/'groceries_benchmark.csv')
+fig,ax=plt.subplots(figsize=(7,4))
+for alg,g in r.groupby('algorithm'): ax.plot(g.min_support*100,g.seconds,marker='o',label=alg)
+ax.set(xlabel='Minimum support (%)',ylabel='Runtime (seconds)',title='Apriori vs FP-Growth on Groceries'); ax.legend(); savefig('groceries_runtime.png'); print('Saved:',OUT/'groceries_runtime.png')
+Đặng Minh Bảo - 6451071002
+Saved: D:\Downloads\6451071002_Lab1\results\groceries_runtime.png
+P2Q18	OK	Run
+Kernel
+Settings
+Help
+Trusted
+-
+Code
+Markdown
+Raw
+JupyterLab
+Python 3 (ipykernel)
+[1]:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+import os, sys
+os.environ['OPENBLAS_NUM_THREADS']='1'
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parent))
+import qrun_specs as _q
+m=_q.m
+BASE=_q.BASE
+COUNTRIES=_q.COUNTRIES
+time=_q.time
+apriori=_q.apriori
+fpgrowth=_q.fpgrowth
+association_rules=_q.association_rules
+[2]:
+1
+2
+3
+4
+5
+6
+7
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from lab1_solutions import DATA, OUT, student, savefig
+student()
+r=pd.read_csv(OUT/'groceries_benchmark.csv'); p=r.pivot(index='min_support',columns='algorithm',values='pattern_count'); print(p.to_string()); print('Counts equal at every threshold:',bool((p['Apriori']==p['FP-Growth']).all())); print('Current project run limits pattern length to 3.')
+Đặng Minh Bảo - 6451071002
+algorithm    Apriori  FP-Growth
+min_support                    
+0.00010       149229     149229
+0.00025        44260      44260
+0.00050        24172      24172
+0.00075        13340      13340
+0.00100         9969       9969
+Counts equal at every threshold: True
+Current project run limits pattern length to 3.

@@ -1,0 +1,501 @@
+[I 2026-12-08 11:25:57.971 ServerApp] Extension package jupyter_lsp took 0.2510s to import
+[I 2026-12-08 11:25:58.335 ServerApp] Extension package jupyter_server_terminals took 0.3601s to import
+[I 2026-12-08 11:25:58.349 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-12-08 11:25:58.364 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2026-12-08 11:25:58.377 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-12-08 11:25:58.391 ServerApp] notebook | extension was successfully linked.
+[I 2026-12-08 11:25:58.400 ServerApp] Writing Jupyter server cookie secret to C:\Users\nk\AppData\Roaming\jupyter\runtime\jupyter_cookie_secret
+[I 2026-12-08 11:25:58.574 ServerApp] notebook_shim | extension was successfully linked.
+[I 2026-12-08 11:25:58.695 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-12-08 11:25:58.698 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-12-08 11:25:58.700 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-12-08 11:25:58.711 LabApp] JupyterLab extension loaded from D:\python314\Lib\site-packages\jupyterlab
+[I 2026-12-08 11:25:58.712 LabApp] JupyterLab application directory is D:\python314\share\jupyter\lab
+[I 2026-12-08 11:25:58.713 LabApp] Extension Manager is 'pypi'.
+[I 2026-12-08 11:25:59.178 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-12-08 11:25:59.190 ServerApp] notebook | extension was successfully loaded.
+[I 2026-12-08 11:25:59.192 ServerApp] Serving notebooks from local directory: D:\Downloads\6451071002_Lab1\.jupyter_capture
+[I 2026-12-08 11:25:59.192 ServerApp] Jupyter Server 2.21.1 is running at:
+[I 2026-12-08 11:25:59.193 ServerApp] http://127.0.0.1:8890/lab?token=...
+[I 2026-12-08 11:25:59.193 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[I 2026-12-08 11:26:03.088 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[I 2026-12-08 11:26:46.496 LabApp] Build is up to date
+[I 2026-12-08 11:28:02.653 ServerApp] Writing notebook-signing key to C:\Users\nk\AppData\Roaming\jupyter\notebook_secret
+[W 2026-12-08 11:28:02.658 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:28:02.822 ServerApp] Kernel started: 23ba628f-b344-4c89-87aa-a0d6e2a988e5
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:28:04.672 ServerApp] Adapting from protocol version 5.3 (kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5) to 5.4 (client).
+[I 2026-12-08 11:28:04.675 ServerApp] Connecting to kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5.
+[W 2026-12-08 11:28:04.688 ServerApp] The websocket_ping_timeout (90000) cannot be longer than the websocket_ping_interval (30000).
+    Setting websocket_ping_timeout=30000
+[I 2026-12-08 11:28:34.388 ServerApp] Starting buffering for 23ba628f-b344-4c89-87aa-a0d6e2a988e5:345a5cfd-d926-444c-8149-9d217cfa8522
+[W 2026-12-08 11:29:08.641 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:29:08.714 ServerApp] Adapting from protocol version 5.3 (kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5) to 5.4 (client).
+[I 2026-12-08 11:29:08.715 ServerApp] Connecting to kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5.
+[I 2026-12-08 11:29:23.092 ServerApp] Starting buffering for 23ba628f-b344-4c89-87aa-a0d6e2a988e5:469debc9-6104-40b8-b0fc-65f6cc04d19d
+[W 2026-12-08 11:30:02.784 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:30:02.863 ServerApp] Adapting from protocol version 5.3 (kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5) to 5.4 (client).
+[I 2026-12-08 11:30:02.865 ServerApp] Connecting to kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5.
+[I 2026-12-08 11:30:13.026 ServerApp] Starting buffering for 23ba628f-b344-4c89-87aa-a0d6e2a988e5:2ff2be2d-acff-4b88-8d44-63c770a128a2
+[W 2026-12-08 11:31:42.522 ServerApp] Notebook P1Q1.ipynb is not trusted
+[I 2026-12-08 11:31:42.671 ServerApp] Kernel started: b0a35897-c978-4de6-9796-ab5d41d7ac81
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:31:44.483 ServerApp] Adapting from protocol version 5.3 (kernel b0a35897-c978-4de6-9796-ab5d41d7ac81) to 5.4 (client).
+[I 2026-12-08 11:31:44.484 ServerApp] Connecting to kernel b0a35897-c978-4de6-9796-ab5d41d7ac81.
+[W 2026-12-08 11:31:53.472 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:31:53.565 ServerApp] Adapting from protocol version 5.3 (kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5) to 5.4 (client).
+[I 2026-12-08 11:31:53.567 ServerApp] Connecting to kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5.
+[I 2026-12-08 11:32:47.627 ServerApp] Starting buffering for b0a35897-c978-4de6-9796-ab5d41d7ac81:a6fe18be-2144-414f-8834-8aad237ca938
+[I 2026-12-08 11:32:47.632 ServerApp] Starting buffering for 23ba628f-b344-4c89-87aa-a0d6e2a988e5:5128d4ea-9712-4b4f-93dc-a6ff3c067533
+[W 2026-12-08 11:32:58.715 ServerApp] Notebook P1Q1.ipynb is not trusted
+[I 2026-12-08 11:32:58.798 ServerApp] Adapting from protocol version 5.3 (kernel b0a35897-c978-4de6-9796-ab5d41d7ac81) to 5.4 (client).
+[I 2026-12-08 11:32:58.800 ServerApp] Connecting to kernel b0a35897-c978-4de6-9796-ab5d41d7ac81.
+[W 2026-12-08 11:33:05.071 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:33:05.120 ServerApp] Adapting from protocol version 5.3 (kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5) to 5.4 (client).
+[I 2026-12-08 11:33:05.121 ServerApp] Connecting to kernel 23ba628f-b344-4c89-87aa-a0d6e2a988e5.
+[W 2026-12-08 11:33:10.787 ServerApp] Notebook P1Q3.ipynb is not trusted
+[I 2026-12-08 11:33:10.904 ServerApp] Kernel started: f7158c28-ac17-4bc5-8fcf-6d41e052dd9f
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:33:12.711 ServerApp] Adapting from protocol version 5.3 (kernel f7158c28-ac17-4bc5-8fcf-6d41e052dd9f) to 5.4 (client).
+[I 2026-12-08 11:33:12.715 ServerApp] Connecting to kernel f7158c28-ac17-4bc5-8fcf-6d41e052dd9f.
+[W 2026-12-08 11:33:21.292 ServerApp] Notebook P1Q4.ipynb is not trusted
+[I 2026-12-08 11:33:21.422 ServerApp] Kernel started: 28abc460-ccbf-4c8a-bc05-ed86ae9a8d69
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:33:23.251 ServerApp] Adapting from protocol version 5.3 (kernel 28abc460-ccbf-4c8a-bc05-ed86ae9a8d69) to 5.4 (client).
+[I 2026-12-08 11:33:23.254 ServerApp] Connecting to kernel 28abc460-ccbf-4c8a-bc05-ed86ae9a8d69.
+[W 2026-12-08 11:33:31.990 ServerApp] Notebook P1Q5.ipynb is not trusted
+[I 2026-12-08 11:33:32.125 ServerApp] Kernel started: 7c1bfbc3-09d3-4c22-9fb0-b3f9eb3f47ea
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:33:34.199 ServerApp] Adapting from protocol version 5.3 (kernel 7c1bfbc3-09d3-4c22-9fb0-b3f9eb3f47ea) to 5.4 (client).
+[I 2026-12-08 11:33:34.203 ServerApp] Connecting to kernel 7c1bfbc3-09d3-4c22-9fb0-b3f9eb3f47ea.
+[W 2026-12-08 11:33:43.016 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:33:43.159 ServerApp] Kernel started: ea59cc60-a2b4-4b6d-bf63-837a774b7f19
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:33:45.136 ServerApp] Adapting from protocol version 5.3 (kernel ea59cc60-a2b4-4b6d-bf63-837a774b7f19) to 5.4 (client).
+[I 2026-12-08 11:33:45.139 ServerApp] Connecting to kernel ea59cc60-a2b4-4b6d-bf63-837a774b7f19.
+[W 2026-12-08 11:33:53.912 ServerApp] Notebook P1Q7.ipynb is not trusted
+[I 2026-12-08 11:33:54.020 ServerApp] Kernel started: 00ce72ae-67bd-448f-a7ee-7d6d2825d90b
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:33:55.546 ServerApp] Adapting from protocol version 5.3 (kernel 00ce72ae-67bd-448f-a7ee-7d6d2825d90b) to 5.4 (client).
+[I 2026-12-08 11:33:55.547 ServerApp] Connecting to kernel 00ce72ae-67bd-448f-a7ee-7d6d2825d90b.
+[I 2026-12-08 11:34:03.583 ServerApp] Starting buffering for b0a35897-c978-4de6-9796-ab5d41d7ac81:8570c9fa-340b-4e82-887e-bad520f79f36
+[W 2026-12-08 11:34:04.217 ServerApp] Notebook P1Q8.ipynb is not trusted
+[I 2026-12-08 11:34:04.364 ServerApp] Kernel started: 59978889-dd51-42ae-be3f-36ba157f2b45
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:34:06.184 ServerApp] Adapting from protocol version 5.3 (kernel 59978889-dd51-42ae-be3f-36ba157f2b45) to 5.4 (client).
+[I 2026-12-08 11:34:06.187 ServerApp] Connecting to kernel 59978889-dd51-42ae-be3f-36ba157f2b45.
+[I 2026-12-08 11:34:14.332 ServerApp] Starting buffering for 23ba628f-b344-4c89-87aa-a0d6e2a988e5:e099a632-f5dc-426e-9fcc-cd3678e03646
+[W 2026-12-08 11:34:14.930 ServerApp] Notebook P1Q9.ipynb is not trusted
+[I 2026-12-08 11:34:15.059 ServerApp] Kernel started: 68dcc20f-a3cc-4f98-9312-7bf92ba218e9
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:34:16.705 ServerApp] Adapting from protocol version 5.3 (kernel 68dcc20f-a3cc-4f98-9312-7bf92ba218e9) to 5.4 (client).
+[I 2026-12-08 11:34:16.707 ServerApp] Connecting to kernel 68dcc20f-a3cc-4f98-9312-7bf92ba218e9.
+[I 2026-12-08 11:34:25.106 ServerApp] Starting buffering for f7158c28-ac17-4bc5-8fcf-6d41e052dd9f:8a5cbf1b-bdb1-42e7-b0e0-1b7e4c614849
+[W 2026-12-08 11:34:25.829 ServerApp] Notebook P1Q10.ipynb is not trusted
+[I 2026-12-08 11:34:25.951 ServerApp] Kernel started: 707cc437-6e24-45d3-92d8-5a07cfe10848
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:34:27.689 ServerApp] Adapting from protocol version 5.3 (kernel 707cc437-6e24-45d3-92d8-5a07cfe10848) to 5.4 (client).
+[I 2026-12-08 11:34:27.692 ServerApp] Connecting to kernel 707cc437-6e24-45d3-92d8-5a07cfe10848.
+[I 2026-12-08 11:34:36.158 ServerApp] Starting buffering for 28abc460-ccbf-4c8a-bc05-ed86ae9a8d69:1eebcd18-e123-4083-94b9-377894f796be
+[W 2026-12-08 11:34:36.784 ServerApp] Notebook P1Q11.ipynb is not trusted
+[I 2026-12-08 11:34:36.894 ServerApp] Kernel started: 14c2ddf9-ebfc-4d74-952c-ecd1cc62067a
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:34:38.610 ServerApp] Adapting from protocol version 5.3 (kernel 14c2ddf9-ebfc-4d74-952c-ecd1cc62067a) to 5.4 (client).
+[I 2026-12-08 11:34:38.614 ServerApp] Connecting to kernel 14c2ddf9-ebfc-4d74-952c-ecd1cc62067a.
+[I 2026-12-08 11:34:46.938 ServerApp] Starting buffering for 7c1bfbc3-09d3-4c22-9fb0-b3f9eb3f47ea:c1cd45d7-a050-458c-b550-358d3c3d64c2
+[W 2026-12-08 11:34:47.551 ServerApp] Notebook P1Q12.ipynb is not trusted
+[I 2026-12-08 11:34:47.662 ServerApp] Kernel started: b2636330-6ede-4e3e-a45c-2c92e7f40758
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:34:49.497 ServerApp] Adapting from protocol version 5.3 (kernel b2636330-6ede-4e3e-a45c-2c92e7f40758) to 5.4 (client).
+[I 2026-12-08 11:34:49.498 ServerApp] Connecting to kernel b2636330-6ede-4e3e-a45c-2c92e7f40758.
+[I 2026-12-08 11:34:57.724 ServerApp] Starting buffering for ea59cc60-a2b4-4b6d-bf63-837a774b7f19:b8c14428-f89f-475d-8228-4bef24796b0f
+[W 2026-12-08 11:34:58.315 ServerApp] Notebook P1Q14.ipynb is not trusted
+[I 2026-12-08 11:34:58.429 ServerApp] Kernel started: d63cfd98-4a08-48dd-b078-4277e23b1d0c
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:34:59.936 ServerApp] Adapting from protocol version 5.3 (kernel d63cfd98-4a08-48dd-b078-4277e23b1d0c) to 5.4 (client).
+[I 2026-12-08 11:34:59.937 ServerApp] Connecting to kernel d63cfd98-4a08-48dd-b078-4277e23b1d0c.
+[I 2026-12-08 11:35:08.458 ServerApp] Starting buffering for 00ce72ae-67bd-448f-a7ee-7d6d2825d90b:35db9da6-35a2-4615-b161-b17212074ec5
+[W 2026-12-08 11:35:08.988 ServerApp] Notebook P1Q15.ipynb is not trusted
+[I 2026-12-08 11:35:09.123 ServerApp] Kernel started: 2e6d441a-9b2d-42d1-afd5-a1554b7613dd
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:35:10.812 ServerApp] Adapting from protocol version 5.3 (kernel 2e6d441a-9b2d-42d1-afd5-a1554b7613dd) to 5.4 (client).
+[I 2026-12-08 11:35:10.813 ServerApp] Connecting to kernel 2e6d441a-9b2d-42d1-afd5-a1554b7613dd.
+[I 2026-12-08 11:35:18.700 ServerApp] Starting buffering for 59978889-dd51-42ae-be3f-36ba157f2b45:3eb78efe-fadf-4b87-8a55-2cbc5f6b6ea5
+[W 2026-12-08 11:35:19.281 ServerApp] Notebook P1Q16.ipynb is not trusted
+[I 2026-12-08 11:35:19.415 ServerApp] Kernel started: d04b093d-4645-4a4e-aaf4-3422d07ba72a
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:35:21.081 ServerApp] Adapting from protocol version 5.3 (kernel d04b093d-4645-4a4e-aaf4-3422d07ba72a) to 5.4 (client).
+[I 2026-12-08 11:35:21.084 ServerApp] Connecting to kernel d04b093d-4645-4a4e-aaf4-3422d07ba72a.
+[I 2026-12-08 11:35:29.497 ServerApp] Starting buffering for 68dcc20f-a3cc-4f98-9312-7bf92ba218e9:b254b738-9672-4a72-a631-894967fe9fee
+[W 2026-12-08 11:35:30.045 ServerApp] Notebook P1Q17.ipynb is not trusted
+[I 2026-12-08 11:35:30.169 ServerApp] Kernel started: c1ad91ee-e963-47cf-a34b-2a26cae5a4a9
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:35:31.858 ServerApp] Adapting from protocol version 5.3 (kernel c1ad91ee-e963-47cf-a34b-2a26cae5a4a9) to 5.4 (client).
+[I 2026-12-08 11:35:31.862 ServerApp] Connecting to kernel c1ad91ee-e963-47cf-a34b-2a26cae5a4a9.
+[I 2026-12-08 11:35:39.920 ServerApp] Starting buffering for 707cc437-6e24-45d3-92d8-5a07cfe10848:504d558d-a31d-4815-a7af-e665e5dac279
+[W 2026-12-08 11:35:40.447 ServerApp] Notebook P1Q18.ipynb is not trusted
+[I 2026-12-08 11:35:40.574 ServerApp] Kernel started: 9cdac2a6-8e31-4e72-941f-5f13ebfeb485
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:35:42.455 ServerApp] Adapting from protocol version 5.3 (kernel 9cdac2a6-8e31-4e72-941f-5f13ebfeb485) to 5.4 (client).
+[I 2026-12-08 11:35:42.458 ServerApp] Connecting to kernel 9cdac2a6-8e31-4e72-941f-5f13ebfeb485.
+OpenBLAS error: Memory allocation still failed after 10 retries, giving up.
+O[I 2026-12-08 11:35:43.556 ServerApp] AsyncIOLoopKernelRestarter: restarting kernel (1/5), new random ports
+[W 2026-12-08 11:35:43.556 ServerApp] kernel 9cdac2a6-8e31-4e72-941f-5f13ebfeb485 restarted
+[I 2026-12-08 11:35:43.560 ServerApp] Starting buffering for 9cdac2a6-8e31-4e72-941f-5f13ebfeb485:8d887d44-58e7-452b-b538-8f41e4740120
+[I 2026-12-08 11:35:43.578 ServerApp] Adapting from protocol version 5.3 (kernel 9cdac2a6-8e31-4e72-941f-5f13ebfeb485) to 5.4 (client).
+[I 2026-12-08 11:35:43.579 ServerApp] Connecting to kernel 9cdac2a6-8e31-4e72-941f-5f13ebfeb485.
+[I 2026-12-08 11:35:43.579 ServerApp] Restoring connection for 9cdac2a6-8e31-4e72-941f-5f13ebfeb485:8d887d44-58e7-452b-b538-8f41e4740120
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:37:12.395 ServerApp] Starting buffering for 14c2ddf9-ebfc-4d74-952c-ecd1cc62067a:70cc159f-2c28-423e-8b11-af69c3ed1ea0
+[I 2026-12-08 11:37:12.397 ServerApp] Starting buffering for c1ad91ee-e963-47cf-a34b-2a26cae5a4a9:5a40abf9-ed1b-4379-9913-f12d62a0aa0f
+[I 2026-12-08 11:37:12.400 ServerApp] Starting buffering for 9cdac2a6-8e31-4e72-941f-5f13ebfeb485:8d887d44-58e7-452b-b538-8f41e4740120
+[I 2026-12-08 11:37:12.401 ServerApp] Starting buffering for 2e6d441a-9b2d-42d1-afd5-a1554b7613dd:4f5662a1-c82e-4d83-bcfd-73cbb9554263
+[I 2026-12-08 11:37:12.404 ServerApp] Starting buffering for b2636330-6ede-4e3e-a45c-2c92e7f40758:40d8cf76-5539-4f3f-84b2-94b1e2e68cd0
+[I 2026-12-08 11:37:12.406 ServerApp] Starting buffering for d04b093d-4645-4a4e-aaf4-3422d07ba72a:fcf580a9-a2cd-4ddd-bafd-59e9ea81988d
+[I 2026-12-08 11:37:12.407 ServerApp] Starting buffering for d63cfd98-4a08-48dd-b078-4277e23b1d0c:3ec9b3b7-f599-4182-b5e9-d31809640516
+[I 2026-12-08 11:37:22.073 ServerApp] Kernel shutdown: 23ba628f-b344-4c89-87aa-a0d6e2a988e5
+[I 2026-12-08 11:37:22.512 ServerApp] Kernel shutdown: b0a35897-c978-4de6-9796-ab5d41d7ac81
+[I 2026-12-08 11:37:22.855 ServerApp] Kernel shutdown: f7158c28-ac17-4bc5-8fcf-6d41e052dd9f
+[I 2026-12-08 11:37:23.194 ServerApp] Kernel shutdown: 28abc460-ccbf-4c8a-bc05-ed86ae9a8d69
+[I 2026-12-08 11:37:23.528 ServerApp] Kernel shutdown: 7c1bfbc3-09d3-4c22-9fb0-b3f9eb3f47ea
+[I 2026-12-08 11:37:23.977 ServerApp] Kernel shutdown: ea59cc60-a2b4-4b6d-bf63-837a774b7f19
+[I 2026-12-08 11:37:24.322 ServerApp] Kernel shutdown: 00ce72ae-67bd-448f-a7ee-7d6d2825d90b
+[I 2026-12-08 11:37:24.761 ServerApp] Kernel shutdown: 59978889-dd51-42ae-be3f-36ba157f2b45
+[I 2026-12-08 11:37:25.205 ServerApp] Kernel shutdown: 68dcc20f-a3cc-4f98-9312-7bf92ba218e9
+[I 2026-12-08 11:37:25.543 ServerApp] Kernel shutdown: 707cc437-6e24-45d3-92d8-5a07cfe10848
+[I 2026-12-08 11:37:25.877 ServerApp] Kernel shutdown: 14c2ddf9-ebfc-4d74-952c-ecd1cc62067a
+[I 2026-12-08 11:37:26.310 ServerApp] Kernel shutdown: b2636330-6ede-4e3e-a45c-2c92e7f40758
+[I 2026-12-08 11:37:26.661 ServerApp] Kernel shutdown: d63cfd98-4a08-48dd-b078-4277e23b1d0c
+[I 2026-12-08 11:37:27.110 ServerApp] Kernel shutdown: 2e6d441a-9b2d-42d1-afd5-a1554b7613dd
+[I 2026-12-08 11:37:27.548 ServerApp] Kernel shutdown: d04b093d-4645-4a4e-aaf4-3422d07ba72a
+[I 2026-12-08 11:37:27.985 ServerApp] Kernel shutdown: c1ad91ee-e963-47cf-a34b-2a26cae5a4a9
+[I 2026-12-08 11:37:28.427 ServerApp] Kernel shutdown: 9cdac2a6-8e31-4e72-941f-5f13ebfeb485
+[W 2026-12-08 11:38:29.634 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:38:29.773 ServerApp] Kernel started: 77e28baf-0dc0-4038-abc1-7944dce29034
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:38:30.791 ServerApp] Adapting from protocol version 5.3 (kernel 77e28baf-0dc0-4038-abc1-7944dce29034) to 5.4 (client).
+[I 2026-12-08 11:38:30.792 ServerApp] Connecting to kernel 77e28baf-0dc0-4038-abc1-7944dce29034.
+[I 2026-12-08 11:38:34.693 ServerApp] Kernel shutdown: 77e28baf-0dc0-4038-abc1-7944dce29034
+[W 2026-12-08 11:38:35.515 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:38:35.585 ServerApp] Kernel started: 3096e87a-acf9-4434-bd45-f203a36c8049
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:38:36.324 ServerApp] Adapting from protocol version 5.3 (kernel 3096e87a-acf9-4434-bd45-f203a36c8049) to 5.4 (client).
+[I 2026-12-08 11:38:36.325 ServerApp] Connecting to kernel 3096e87a-acf9-4434-bd45-f203a36c8049.
+[I 2026-12-08 11:38:40.840 ServerApp] Kernel shutdown: 3096e87a-acf9-4434-bd45-f203a36c8049
+[W 2026-12-08 11:38:41.686 ServerApp] Notebook P2Q7.ipynb is not trusted
+[I 2026-12-08 11:38:41.785 ServerApp] Kernel started: 390d6ed5-7666-4d05-879b-a4dbf434664d
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:38:42.615 ServerApp] Adapting from protocol version 5.3 (kernel 390d6ed5-7666-4d05-879b-a4dbf434664d) to 5.4 (client).
+[I 2026-12-08 11:38:42.616 ServerApp] Connecting to kernel 390d6ed5-7666-4d05-879b-a4dbf434664d.
+[I 2026-12-08 11:38:47.423 ServerApp] Kernel shutdown: 390d6ed5-7666-4d05-879b-a4dbf434664d
+[IPKernelApp] ERROR | Exception in message handler:
+Traceback (most recent call last):
+  File "D:\python314\Lib\site-packages\ipykernel\kernelbase.py", line 508, in dispatch_shell
+    await result
+  File "D:\python314\Lib\site-packages\ipykernel\ipkernel.py", line 372, in execute_request
+    await super().execute_request(stream, ident, parent)
+  File "D:\python314\Lib\site-packages\ipykernel\kernelbase.py", line 914, in execute_request
+    reply_msg: dict[str, t.Any] = self.session.send(  # type:ignore[assignment]
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        stream,
+        ^^^^^^^
+    ...<4 lines>...
+        ident=ident,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "D:\python314\Lib\site-packages\jupyter_client\session.py", line 867, in send
+    stream.send_multipart(to_send, copy=copy)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\python314\Lib\site-packages\zmq\sugar\socket.py", line 765, in send_multipart
+    self.send(msg, zmq.SNDMORE | flags, copy=copy, track=track)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python314\Lib\site-packages\zmq\sugar\socket.py", line 713, in send
+    return super().send(data, flags=flags, copy=copy, track=track)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "zmq/backend/cython/_zmq.py", line 1152, in zmq.backend.cython._zmq.Socket.send
+    def send(self, data, flags=0, copy: bint = True, track: bint = False):
+    ^^^^^^^
+  File "zmq/backend/cython/_zmq.py", line 1194, in zmq.backend.cython._zmq.Socket.send
+    _check_closed(self)
+    ^^^
+  File "zmq/backend/cython/_zmq.py", line 1339, in zmq.backend.cython._zmq._check_closed
+    raise ZMQError(ENOTSOCK)
+    ^^^
+zmq.error.ZMQError: not a socket
+[W 2026-12-08 11:38:49.056 ServerApp] Notebook P2Q14.ipynb is not trusted
+[I 2026-12-08 11:38:49.149 ServerApp] Kernel started: 9e4ed733-172a-4ddf-9d21-4a26fe955694
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:38:49.883 ServerApp] Adapting from protocol version 5.3 (kernel 9e4ed733-172a-4ddf-9d21-4a26fe955694) to 5.4 (client).
+[I 2026-12-08 11:38:49.884 ServerApp] Connecting to kernel 9e4ed733-172a-4ddf-9d21-4a26fe955694.
+[I 2026-12-08 11:38:54.291 ServerApp] Kernel shutdown: 9e4ed733-172a-4ddf-9d21-4a26fe955694
+[W 2026-12-08 11:40:06.435 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:40:06.587 ServerApp] Kernel started: 59d6307f-802f-4e33-af6c-45654119568f
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:40:07.347 ServerApp] Adapting from protocol version 5.3 (kernel 59d6307f-802f-4e33-af6c-45654119568f) to 5.4 (client).
+[I 2026-12-08 11:40:07.348 ServerApp] Connecting to kernel 59d6307f-802f-4e33-af6c-45654119568f.
+[I 2026-12-08 11:40:12.760 ServerApp] Kernel shutdown: 59d6307f-802f-4e33-af6c-45654119568f
+[W 2026-12-08 11:40:13.722 ServerApp] Notebook P2Q7.ipynb is not trusted
+[I 2026-12-08 11:40:13.802 ServerApp] Kernel started: 64ab2be0-52fb-4eb7-b9a2-371afd90541a
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:40:14.602 ServerApp] Adapting from protocol version 5.3 (kernel 64ab2be0-52fb-4eb7-b9a2-371afd90541a) to 5.4 (client).
+[I 2026-12-08 11:40:14.603 ServerApp] Connecting to kernel 64ab2be0-52fb-4eb7-b9a2-371afd90541a.
+[I 2026-12-08 11:40:45.321 ServerApp] Kernel shutdown: 64ab2be0-52fb-4eb7-b9a2-371afd90541a
+[W 2026-12-08 11:40:46.430 ServerApp] Notebook P2Q14.ipynb is not trusted
+[I 2026-12-08 11:40:46.515 ServerApp] Kernel started: 6ddd9ff1-ee68-4505-9d54-a619102e52b2
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:40:47.319 ServerApp] Adapting from protocol version 5.3 (kernel 6ddd9ff1-ee68-4505-9d54-a619102e52b2) to 5.4 (client).
+[I 2026-12-08 11:40:47.320 ServerApp] Connecting to kernel 6ddd9ff1-ee68-4505-9d54-a619102e52b2.
+[I 2026-12-08 11:40:54.623 ServerApp] Kernel shutdown: 6ddd9ff1-ee68-4505-9d54-a619102e52b2
+[W 2026-12-08 11:42:46.242 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:42:46.351 ServerApp] Kernel started: fe2cf4b9-e168-495c-bed1-fa8a6b7bddd8
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:42:47.095 ServerApp] Adapting from protocol version 5.3 (kernel fe2cf4b9-e168-495c-bed1-fa8a6b7bddd8) to 5.4 (client).
+[I 2026-12-08 11:42:47.096 ServerApp] Connecting to kernel fe2cf4b9-e168-495c-bed1-fa8a6b7bddd8.
+[I 2026-12-08 11:42:52.000 ServerApp] Kernel shutdown: fe2cf4b9-e168-495c-bed1-fa8a6b7bddd8
+[W 2026-12-08 11:43:48.845 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:43:48.945 ServerApp] Kernel started: 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:43:49.711 ServerApp] Adapting from protocol version 5.3 (kernel 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e) to 5.4 (client).
+[I 2026-12-08 11:43:49.711 ServerApp] Connecting to kernel 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e.
+[I 2026-12-08 11:43:50.032 ServerApp] Starting buffering for 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e:b550b52b-94bc-47ae-971a-d07dd7497814
+[W 2026-12-08 11:44:00.357 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:44:00.411 ServerApp] Adapting from protocol version 5.3 (kernel 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e) to 5.4 (client).
+[I 2026-12-08 11:44:00.412 ServerApp] Connecting to kernel 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e.
+[I 2026-12-08 11:44:01.553 ServerApp] Starting buffering for 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e:3dc573e2-1fe5-4053-9022-df410b1292cc
+[W 2026-12-08 11:44:54.128 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:44:54.182 ServerApp] Adapting from protocol version 5.3 (kernel 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e) to 5.4 (client).
+[I 2026-12-08 11:44:54.182 ServerApp] Connecting to kernel 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e.
+[I 2026-12-08 11:44:59.940 ServerApp] Kernel shutdown: 5ca9539c-2d37-4f3b-bd43-bdcb17d0f47e
+[W 2026-12-08 11:45:30.929 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:45:31.045 ServerApp] Kernel started: 622da0ec-39f8-429f-8693-34868dc7565d
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:45:31.802 ServerApp] Adapting from protocol version 5.3 (kernel 622da0ec-39f8-429f-8693-34868dc7565d) to 5.4 (client).
+[I 2026-12-08 11:45:31.803 ServerApp] Connecting to kernel 622da0ec-39f8-429f-8693-34868dc7565d.
+[I 2026-12-08 11:45:37.789 ServerApp] Kernel shutdown: 622da0ec-39f8-429f-8693-34868dc7565d
+[W 2026-12-08 11:47:29.558 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:47:29.685 ServerApp] Kernel started: c96a00a4-9db2-4761-b0d3-aec5b68bf107
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:47:30.712 ServerApp] Adapting from protocol version 5.3 (kernel c96a00a4-9db2-4761-b0d3-aec5b68bf107) to 5.4 (client).
+[I 2026-12-08 11:47:30.713 ServerApp] Connecting to kernel c96a00a4-9db2-4761-b0d3-aec5b68bf107.
+[I 2026-12-08 11:47:36.744 ServerApp] Kernel shutdown: c96a00a4-9db2-4761-b0d3-aec5b68bf107
+[W 2026-12-08 11:48:15.181 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:48:15.303 ServerApp] Kernel started: ce204cc0-edd9-477a-a38e-dc9f216ac3ca
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:48:17.125 ServerApp] Adapting from protocol version 5.3 (kernel ce204cc0-edd9-477a-a38e-dc9f216ac3ca) to 5.4 (client).
+[I 2026-12-08 11:48:17.127 ServerApp] Connecting to kernel ce204cc0-edd9-477a-a38e-dc9f216ac3ca.
+[I 2026-12-08 11:48:27.607 ServerApp] Kernel shutdown: ce204cc0-edd9-477a-a38e-dc9f216ac3ca
+[W 2026-12-08 11:49:13.586 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:49:13.713 ServerApp] Kernel started: db90c815-0628-4eea-8058-ada749c8f92a
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:49:15.517 ServerApp] Adapting from protocol version 5.3 (kernel db90c815-0628-4eea-8058-ada749c8f92a) to 5.4 (client).
+[I 2026-12-08 11:49:15.520 ServerApp] Connecting to kernel db90c815-0628-4eea-8058-ada749c8f92a.
+[I 2026-12-08 11:49:19.246 ServerApp] Starting buffering for db90c815-0628-4eea-8058-ada749c8f92a:148bc924-b925-4f8d-80ee-203aa5997d11
+[W 2026-12-08 11:50:09.236 ServerApp] Notebook P1Q1.ipynb is not trusted
+[I 2026-12-08 11:50:09.368 ServerApp] Kernel started: c61c259b-405c-4380-9c46-536e235c2b31
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:50:11.297 ServerApp] Adapting from protocol version 5.3 (kernel c61c259b-405c-4380-9c46-536e235c2b31) to 5.4 (client).
+[I 2026-12-08 11:50:11.299 ServerApp] Connecting to kernel c61c259b-405c-4380-9c46-536e235c2b31.
+[I 2026-12-08 11:50:21.489 ServerApp] Kernel shutdown: c61c259b-405c-4380-9c46-536e235c2b31
+[W 2026-12-08 11:50:22.826 ServerApp] Notebook P1Q2.ipynb is not trusted
+[I 2026-12-08 11:50:22.968 ServerApp] Kernel started: 64af20a5-8083-4a1f-b3ee-712191bac8a5
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:50:24.685 ServerApp] Adapting from protocol version 5.3 (kernel 64af20a5-8083-4a1f-b3ee-712191bac8a5) to 5.4 (client).
+[I 2026-12-08 11:50:24.688 ServerApp] Connecting to kernel 64af20a5-8083-4a1f-b3ee-712191bac8a5.
+[I 2026-12-08 11:50:32.592 ServerApp] Kernel shutdown: 64af20a5-8083-4a1f-b3ee-712191bac8a5
+[W 2026-12-08 11:50:33.955 ServerApp] Notebook P1Q3.ipynb is not trusted
+[I 2026-12-08 11:50:34.118 ServerApp] Kernel started: 4fb38df5-fa14-4630-9d1b-25e842bed2c8
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:50:35.899 ServerApp] Adapting from protocol version 5.3 (kernel 4fb38df5-fa14-4630-9d1b-25e842bed2c8) to 5.4 (client).
+[I 2026-12-08 11:50:35.901 ServerApp] Connecting to kernel 4fb38df5-fa14-4630-9d1b-25e842bed2c8.
+[I 2026-12-08 11:50:45.843 ServerApp] Kernel shutdown: 4fb38df5-fa14-4630-9d1b-25e842bed2c8
+[W 2026-12-08 11:50:47.369 ServerApp] Notebook P1Q4.ipynb is not trusted
+[I 2026-12-08 11:50:47.510 ServerApp] Kernel started: 1491a147-3d4d-4ebb-b4b7-88f7836a1c31
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:50:49.179 ServerApp] Adapting from protocol version 5.3 (kernel 1491a147-3d4d-4ebb-b4b7-88f7836a1c31) to 5.4 (client).
+[I 2026-12-08 11:50:49.182 ServerApp] Connecting to kernel 1491a147-3d4d-4ebb-b4b7-88f7836a1c31.
+[I 2026-12-08 11:50:57.760 ServerApp] Kernel shutdown: 1491a147-3d4d-4ebb-b4b7-88f7836a1c31
+[W 2026-12-08 11:50:59.197 ServerApp] Notebook P1Q5.ipynb is not trusted
+[I 2026-12-08 11:50:59.358 ServerApp] Kernel started: d3d838a0-84ed-46c4-b05d-edb4ec7110d1
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:51:01.145 ServerApp] Adapting from protocol version 5.3 (kernel d3d838a0-84ed-46c4-b05d-edb4ec7110d1) to 5.4 (client).
+[I 2026-12-08 11:51:01.148 ServerApp] Connecting to kernel d3d838a0-84ed-46c4-b05d-edb4ec7110d1.
+[I 2026-12-08 11:51:09.656 ServerApp] Kernel shutdown: d3d838a0-84ed-46c4-b05d-edb4ec7110d1
+[W 2026-12-08 11:51:11.047 ServerApp] Notebook P1Q6.ipynb is not trusted
+[I 2026-12-08 11:51:11.119 ServerApp] Adapting from protocol version 5.3 (kernel db90c815-0628-4eea-8058-ada749c8f92a) to 5.4 (client).
+[I 2026-12-08 11:51:11.122 ServerApp] Connecting to kernel db90c815-0628-4eea-8058-ada749c8f92a.
+[I 2026-12-08 11:51:22.780 ServerApp] Kernel shutdown: db90c815-0628-4eea-8058-ada749c8f92a
+[W 2026-12-08 11:51:24.160 ServerApp] Notebook P1Q7.ipynb is not trusted
+[I 2026-12-08 11:51:24.306 ServerApp] Kernel started: f6597ec2-3216-4548-ba1e-cdff59cd121a
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:51:26.071 ServerApp] Adapting from protocol version 5.3 (kernel f6597ec2-3216-4548-ba1e-cdff59cd121a) to 5.4 (client).
+[I 2026-12-08 11:51:26.074 ServerApp] Connecting to kernel f6597ec2-3216-4548-ba1e-cdff59cd121a.
+[I 2026-12-08 11:51:35.746 ServerApp] Kernel shutdown: f6597ec2-3216-4548-ba1e-cdff59cd121a
+[W 2026-12-08 11:51:37.053 ServerApp] Notebook P1Q8.ipynb is not trusted
+[I 2026-12-08 11:51:37.206 ServerApp] Kernel started: c0db8121-cf2a-43b0-b9b9-c7ec136a4c6d
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:51:39.101 ServerApp] Adapting from protocol version 5.3 (kernel c0db8121-cf2a-43b0-b9b9-c7ec136a4c6d) to 5.4 (client).
+[I 2026-12-08 11:51:39.103 ServerApp] Connecting to kernel c0db8121-cf2a-43b0-b9b9-c7ec136a4c6d.
+[I 2026-12-08 11:51:47.400 ServerApp] Kernel shutdown: c0db8121-cf2a-43b0-b9b9-c7ec136a4c6d
+[W 2026-12-08 11:51:48.813 ServerApp] Notebook P1Q9.ipynb is not trusted
+[I 2026-12-08 11:51:48.911 ServerApp] Kernel started: 2f2d433c-3ab2-4137-8334-512bd8661f10
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:51:50.668 ServerApp] Adapting from protocol version 5.3 (kernel 2f2d433c-3ab2-4137-8334-512bd8661f10) to 5.4 (client).
+[I 2026-12-08 11:51:50.671 ServerApp] Connecting to kernel 2f2d433c-3ab2-4137-8334-512bd8661f10.
+[I 2026-12-08 11:51:59.211 ServerApp] Kernel shutdown: 2f2d433c-3ab2-4137-8334-512bd8661f10
+[W 2026-12-08 11:52:00.649 ServerApp] Notebook P1Q10.ipynb is not trusted
+[I 2026-12-08 11:52:00.823 ServerApp] Kernel started: 47b818ae-0bdc-466e-8bb6-44bd93a53549
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:52:02.908 ServerApp] Adapting from protocol version 5.3 (kernel 47b818ae-0bdc-466e-8bb6-44bd93a53549) to 5.4 (client).
+[I 2026-12-08 11:52:02.911 ServerApp] Connecting to kernel 47b818ae-0bdc-466e-8bb6-44bd93a53549.
+[I 2026-12-08 11:52:11.059 ServerApp] Kernel shutdown: 47b818ae-0bdc-466e-8bb6-44bd93a53549
+[W 2026-12-08 11:52:12.474 ServerApp] Notebook P1Q11.ipynb is not trusted
+[I 2026-12-08 11:52:12.617 ServerApp] Kernel started: c4720bc5-c38b-4ec1-a880-43b39c16f4f6
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:52:14.415 ServerApp] Adapting from protocol version 5.3 (kernel c4720bc5-c38b-4ec1-a880-43b39c16f4f6) to 5.4 (client).
+[I 2026-12-08 11:52:14.418 ServerApp] Connecting to kernel c4720bc5-c38b-4ec1-a880-43b39c16f4f6.
+[I 2026-12-08 11:52:22.423 ServerApp] Kernel shutdown: c4720bc5-c38b-4ec1-a880-43b39c16f4f6
+[W 2026-12-08 11:52:23.744 ServerApp] Notebook P1Q12.ipynb is not trusted
+[I 2026-12-08 11:52:23.900 ServerApp] Kernel started: a37001b3-0cb5-4ca2-bb57-420cb6fcfea9
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:52:25.689 ServerApp] Adapting from protocol version 5.3 (kernel a37001b3-0cb5-4ca2-bb57-420cb6fcfea9) to 5.4 (client).
+[I 2026-12-08 11:52:25.692 ServerApp] Connecting to kernel a37001b3-0cb5-4ca2-bb57-420cb6fcfea9.
+[I 2026-12-08 11:52:34.125 ServerApp] Kernel shutdown: a37001b3-0cb5-4ca2-bb57-420cb6fcfea9
+[W 2026-12-08 11:52:35.489 ServerApp] Notebook P1Q14.ipynb is not trusted
+[I 2026-12-08 11:52:35.633 ServerApp] Kernel started: 66f9239f-4d3f-4af8-98fe-37a20fc143af
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:52:37.268 ServerApp] Adapting from protocol version 5.3 (kernel 66f9239f-4d3f-4af8-98fe-37a20fc143af) to 5.4 (client).
+[I 2026-12-08 11:52:37.271 ServerApp] Connecting to kernel 66f9239f-4d3f-4af8-98fe-37a20fc143af.
+[I 2026-12-08 11:52:48.677 ServerApp] Kernel shutdown: 66f9239f-4d3f-4af8-98fe-37a20fc143af
+[W 2026-12-08 11:52:49.991 ServerApp] Notebook P1Q15.ipynb is not trusted
+[I 2026-12-08 11:52:50.153 ServerApp] Kernel started: b231da43-ffc2-4c79-b8b9-8915ebe931a6
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:52:51.856 ServerApp] Adapting from protocol version 5.3 (kernel b231da43-ffc2-4c79-b8b9-8915ebe931a6) to 5.4 (client).
+[I 2026-12-08 11:52:51.859 ServerApp] Connecting to kernel b231da43-ffc2-4c79-b8b9-8915ebe931a6.
+[I 2026-12-08 11:53:02.819 ServerApp] Kernel shutdown: b231da43-ffc2-4c79-b8b9-8915ebe931a6
+[W 2026-12-08 11:53:04.222 ServerApp] Notebook P1Q16.ipynb is not trusted
+[I 2026-12-08 11:53:04.350 ServerApp] Kernel started: bca55a31-c61f-4440-a596-d125c843ddfb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:53:05.955 ServerApp] Adapting from protocol version 5.3 (kernel bca55a31-c61f-4440-a596-d125c843ddfb) to 5.4 (client).
+[I 2026-12-08 11:53:05.957 ServerApp] Connecting to kernel bca55a31-c61f-4440-a596-d125c843ddfb.
+[I 2026-12-08 11:53:17.558 ServerApp] Kernel shutdown: bca55a31-c61f-4440-a596-d125c843ddfb
+[W 2026-12-08 11:53:18.871 ServerApp] Notebook P1Q17.ipynb is not trusted
+[I 2026-12-08 11:53:18.981 ServerApp] Kernel started: 0c927be2-6a4c-4cee-b373-dba7ff9e63dd
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:53:20.851 ServerApp] Adapting from protocol version 5.3 (kernel 0c927be2-6a4c-4cee-b373-dba7ff9e63dd) to 5.4 (client).
+[I 2026-12-08 11:53:20.854 ServerApp] Connecting to kernel 0c927be2-6a4c-4cee-b373-dba7ff9e63dd.
+[I 2026-12-08 11:53:32.345 ServerApp] Kernel shutdown: 0c927be2-6a4c-4cee-b373-dba7ff9e63dd
+[W 2026-12-08 11:53:33.805 ServerApp] Notebook P1Q18.ipynb is not trusted
+[I 2026-12-08 11:53:33.955 ServerApp] Kernel started: b5425890-94af-4f7e-91b9-771affb194e2
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:53:35.743 ServerApp] Adapting from protocol version 5.3 (kernel b5425890-94af-4f7e-91b9-771affb194e2) to 5.4 (client).
+[I 2026-12-08 11:53:35.745 ServerApp] Connecting to kernel b5425890-94af-4f7e-91b9-771affb194e2.
+[I 2026-12-08 11:53:47.211 ServerApp] Kernel shutdown: b5425890-94af-4f7e-91b9-771affb194e2
+[W 2026-12-08 11:53:48.677 ServerApp] Notebook P2Q1.ipynb is not trusted
+[I 2026-12-08 11:53:48.867 ServerApp] Kernel started: b7fbb17e-a7bd-4bff-b207-6af93a69ec92
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:53:50.937 ServerApp] Adapting from protocol version 5.3 (kernel b7fbb17e-a7bd-4bff-b207-6af93a69ec92) to 5.4 (client).
+[I 2026-12-08 11:53:50.940 ServerApp] Connecting to kernel b7fbb17e-a7bd-4bff-b207-6af93a69ec92.
+[I 2026-12-08 11:54:59.478 ServerApp] Kernel shutdown: b7fbb17e-a7bd-4bff-b207-6af93a69ec92
+[W 2026-12-08 11:55:01.191 ServerApp] Notebook P2Q2.ipynb is not trusted
+[I 2026-12-08 11:55:01.383 ServerApp] Kernel started: fcb626b4-1a49-4307-849d-54cfdf4c7b81
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:55:03.058 ServerApp] Adapting from protocol version 5.3 (kernel fcb626b4-1a49-4307-849d-54cfdf4c7b81) to 5.4 (client).
+[I 2026-12-08 11:55:03.059 ServerApp] Connecting to kernel fcb626b4-1a49-4307-849d-54cfdf4c7b81.
+[I 2026-12-08 11:56:12.590 ServerApp] Kernel shutdown: fcb626b4-1a49-4307-849d-54cfdf4c7b81
+[W 2026-12-08 11:56:14.425 ServerApp] Notebook P2Q3.ipynb is not trusted
+[I 2026-12-08 11:56:14.639 ServerApp] Kernel started: 53c1104f-b665-4dc5-85c8-da2411d19055
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:56:16.683 ServerApp] Adapting from protocol version 5.3 (kernel 53c1104f-b665-4dc5-85c8-da2411d19055) to 5.4 (client).
+[I 2026-12-08 11:56:16.686 ServerApp] Connecting to kernel 53c1104f-b665-4dc5-85c8-da2411d19055.
+[I 2026-12-08 11:57:13.606 ServerApp] Kernel shutdown: 53c1104f-b665-4dc5-85c8-da2411d19055
+[W 2026-12-08 11:57:15.613 ServerApp] Notebook P2Q4.ipynb is not trusted
+[I 2026-12-08 11:57:15.811 ServerApp] Kernel started: b75d63cd-26a9-4a3d-b2ff-f345bf913f37
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:57:17.885 ServerApp] Adapting from protocol version 5.3 (kernel b75d63cd-26a9-4a3d-b2ff-f345bf913f37) to 5.4 (client).
+[I 2026-12-08 11:57:17.887 ServerApp] Connecting to kernel b75d63cd-26a9-4a3d-b2ff-f345bf913f37.
+[I 2026-12-08 11:58:27.631 ServerApp] Kernel shutdown: b75d63cd-26a9-4a3d-b2ff-f345bf913f37
+[W 2026-12-08 11:58:29.181 ServerApp] Notebook P2Q5.ipynb is not trusted
+[I 2026-12-08 11:58:29.332 ServerApp] Kernel started: b7882865-456a-4718-adf8-990ce24e3cc7
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:58:31.285 ServerApp] Adapting from protocol version 5.3 (kernel b7882865-456a-4718-adf8-990ce24e3cc7) to 5.4 (client).
+[I 2026-12-08 11:58:31.288 ServerApp] Connecting to kernel b7882865-456a-4718-adf8-990ce24e3cc7.
+[I 2026-12-08 11:59:46.126 ServerApp] Kernel shutdown: b7882865-456a-4718-adf8-990ce24e3cc7
+[W 2026-12-08 11:59:47.664 ServerApp] Notebook P2Q6.ipynb is not trusted
+[I 2026-12-08 11:59:47.869 ServerApp] Kernel started: 828488d8-5f82-4314-8aad-e80dc642d446
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 11:59:49.754 ServerApp] Adapting from protocol version 5.3 (kernel 828488d8-5f82-4314-8aad-e80dc642d446) to 5.4 (client).
+[I 2026-12-08 11:59:49.756 ServerApp] Connecting to kernel 828488d8-5f82-4314-8aad-e80dc642d446.
+[I 2026-12-08 12:01:06.367 ServerApp] Kernel shutdown: 828488d8-5f82-4314-8aad-e80dc642d446
+[W 2026-12-08 12:01:07.861 ServerApp] Notebook P2Q7.ipynb is not trusted
+[I 2026-12-08 12:01:08.022 ServerApp] Kernel started: b5c673b0-50ac-4211-8e26-53c0b68f479a
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:01:09.856 ServerApp] Adapting from protocol version 5.3 (kernel b5c673b0-50ac-4211-8e26-53c0b68f479a) to 5.4 (client).
+[I 2026-12-08 12:01:09.859 ServerApp] Connecting to kernel b5c673b0-50ac-4211-8e26-53c0b68f479a.
+[I 2026-12-08 12:02:18.126 ServerApp] Kernel shutdown: b5c673b0-50ac-4211-8e26-53c0b68f479a
+[W 2026-12-08 12:02:20.150 ServerApp] Notebook P2Q8.ipynb is not trusted
+[I 2026-12-08 12:02:20.321 ServerApp] Kernel started: 199f5c72-e8af-440a-b4b2-b6e7f773a154
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:02:22.362 ServerApp] Adapting from protocol version 5.3 (kernel 199f5c72-e8af-440a-b4b2-b6e7f773a154) to 5.4 (client).
+[I 2026-12-08 12:02:22.365 ServerApp] Connecting to kernel 199f5c72-e8af-440a-b4b2-b6e7f773a154.
+[I 2026-12-08 12:03:30.225 ServerApp] Kernel shutdown: 199f5c72-e8af-440a-b4b2-b6e7f773a154
+[W 2026-12-08 12:03:32.194 ServerApp] Notebook P2Q9.ipynb is not trusted
+[I 2026-12-08 12:03:32.368 ServerApp] Kernel started: 5521989a-2596-4e34-b0b8-2b69a48f4a6f
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:03:34.363 ServerApp] Adapting from protocol version 5.3 (kernel 5521989a-2596-4e34-b0b8-2b69a48f4a6f) to 5.4 (client).
+[I 2026-12-08 12:03:34.366 ServerApp] Connecting to kernel 5521989a-2596-4e34-b0b8-2b69a48f4a6f.
+[I 2026-12-08 12:04:43.923 ServerApp] Kernel shutdown: 5521989a-2596-4e34-b0b8-2b69a48f4a6f
+[W 2026-12-08 12:04:45.977 ServerApp] Notebook P2Q10.ipynb is not trusted
+[I 2026-12-08 12:04:46.169 ServerApp] Kernel started: b2382cdf-c27e-4e74-bf9b-e349cd383422
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:04:48.051 ServerApp] Adapting from protocol version 5.3 (kernel b2382cdf-c27e-4e74-bf9b-e349cd383422) to 5.4 (client).
+[I 2026-12-08 12:04:48.054 ServerApp] Connecting to kernel b2382cdf-c27e-4e74-bf9b-e349cd383422.
+[I 2026-12-08 12:05:55.441 ServerApp] Kernel shutdown: b2382cdf-c27e-4e74-bf9b-e349cd383422
+[W 2026-12-08 12:05:56.882 ServerApp] Notebook P2Q11.ipynb is not trusted
+[I 2026-12-08 12:05:57.081 ServerApp] Kernel started: b4d9c7c9-31da-436f-8c72-3befb39ae3ea
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:05:58.999 ServerApp] Adapting from protocol version 5.3 (kernel b4d9c7c9-31da-436f-8c72-3befb39ae3ea) to 5.4 (client).
+[I 2026-12-08 12:05:59.000 ServerApp] Connecting to kernel b4d9c7c9-31da-436f-8c72-3befb39ae3ea.
+[I 2026-12-08 12:07:06.809 ServerApp] Kernel shutdown: b4d9c7c9-31da-436f-8c72-3befb39ae3ea
+[W 2026-12-08 12:07:08.368 ServerApp] Notebook P2Q12.ipynb is not trusted
+[I 2026-12-08 12:07:08.516 ServerApp] Kernel started: c8b85008-b3e9-41c5-8c04-5de16ee39be7
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:07:10.452 ServerApp] Adapting from protocol version 5.3 (kernel c8b85008-b3e9-41c5-8c04-5de16ee39be7) to 5.4 (client).
+[I 2026-12-08 12:07:10.454 ServerApp] Connecting to kernel c8b85008-b3e9-41c5-8c04-5de16ee39be7.
+[I 2026-12-08 12:08:18.908 ServerApp] Kernel shutdown: c8b85008-b3e9-41c5-8c04-5de16ee39be7
+[W 2026-12-08 12:08:20.342 ServerApp] Notebook P2Q13.ipynb is not trusted
+[I 2026-12-08 12:08:20.504 ServerApp] Kernel started: 4addc7c7-f74c-4217-9394-86cc7c4f56f3
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:08:22.588 ServerApp] Adapting from protocol version 5.3 (kernel 4addc7c7-f74c-4217-9394-86cc7c4f56f3) to 5.4 (client).
+[I 2026-12-08 12:08:22.590 ServerApp] Connecting to kernel 4addc7c7-f74c-4217-9394-86cc7c4f56f3.
+[I 2026-12-08 12:08:31.343 ServerApp] Kernel shutdown: 4addc7c7-f74c-4217-9394-86cc7c4f56f3
+[W 2026-12-08 12:08:32.779 ServerApp] Notebook P2Q14.ipynb is not trusted
+[I 2026-12-08 12:08:32.900 ServerApp] Kernel started: b5767f2e-0d9a-4543-ad86-64ca31142f7b
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:08:34.886 ServerApp] Adapting from protocol version 5.3 (kernel b5767f2e-0d9a-4543-ad86-64ca31142f7b) to 5.4 (client).
+[I 2026-12-08 12:08:34.889 ServerApp] Connecting to kernel b5767f2e-0d9a-4543-ad86-64ca31142f7b.
+[I 2026-12-08 12:08:47.898 ServerApp] Kernel shutdown: b5767f2e-0d9a-4543-ad86-64ca31142f7b
+[W 2026-12-08 12:08:49.336 ServerApp] Notebook P2Q15.ipynb is not trusted
+[I 2026-12-08 12:08:49.499 ServerApp] Kernel started: 8a422db3-722a-410d-bc29-5c6fa478008f
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:08:51.502 ServerApp] Adapting from protocol version 5.3 (kernel 8a422db3-722a-410d-bc29-5c6fa478008f) to 5.4 (client).
+[I 2026-12-08 12:08:51.505 ServerApp] Connecting to kernel 8a422db3-722a-410d-bc29-5c6fa478008f.
+[I 2026-12-08 12:09:09.629 ServerApp] Kernel shutdown: 8a422db3-722a-410d-bc29-5c6fa478008f
+[W 2026-12-08 12:09:11.098 ServerApp] Notebook P2Q16.ipynb is not trusted
+[I 2026-12-08 12:09:11.307 ServerApp] Kernel started: 52f5e983-a4db-448a-9e1d-6f250b2f5091
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:09:13.365 ServerApp] Adapting from protocol version 5.3 (kernel 52f5e983-a4db-448a-9e1d-6f250b2f5091) to 5.4 (client).
+[I 2026-12-08 12:09:13.369 ServerApp] Connecting to kernel 52f5e983-a4db-448a-9e1d-6f250b2f5091.
+[I 2026-12-08 12:09:20.792 ServerApp] Kernel shutdown: 52f5e983-a4db-448a-9e1d-6f250b2f5091
+[W 2026-12-08 12:09:22.295 ServerApp] Notebook P2Q17.ipynb is not trusted
+[I 2026-12-08 12:09:22.501 ServerApp] Kernel started: b8631627-19e5-49b1-8127-6ff28997c648
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:09:24.541 ServerApp] Adapting from protocol version 5.3 (kernel b8631627-19e5-49b1-8127-6ff28997c648) to 5.4 (client).
+[I 2026-12-08 12:09:24.544 ServerApp] Connecting to kernel b8631627-19e5-49b1-8127-6ff28997c648.
+[I 2026-12-08 12:09:32.725 ServerApp] Kernel shutdown: b8631627-19e5-49b1-8127-6ff28997c648
+[W 2026-12-08 12:09:34.184 ServerApp] Notebook P2Q18.ipynb is not trusted
+[I 2026-12-08 12:09:34.371 ServerApp] Kernel started: f7c75af3-5bc1-4858-a4b4-970d63c38051
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[I 2026-12-08 12:09:36.382 ServerApp] Adapting from protocol version 5.3 (kernel f7c75af3-5bc1-4858-a4b4-970d63c38051) to 5.4 (client).
+[I 2026-12-08 12:09:36.385 ServerApp] Connecting to kernel f7c75af3-5bc1-4858-a4b4-970d63c38051.
+[I 2026-12-08 12:09:43.888 ServerApp] Kernel shutdown: f7c75af3-5bc1-4858-a4b4-970d63c38051
